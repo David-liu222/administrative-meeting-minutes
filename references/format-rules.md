@@ -1,0 +1,23 @@
+# Public format rules
+
+Use these rules only when the user has confirmed the corresponding Word pattern. The supplied template remains the visual authority.
+
+## Baseline page and title controls
+
+- A4 portrait; use the user-confirmed page margins. Do not invent page geometry when no template is supplied.
+- Keep the fixed `会 议 纪 要` title at 24 pt bold when that is the supplied pattern.
+- For the confirmed reception-review pattern, use a centered 黑体小二 (18 pt), non-bold meeting title with 0.5 line before and after.
+- Retain the template's page-number footer and source-derived closing alignment.
+
+## Paragraph controls
+
+- Agenda and body: 仿宋 14 pt, about two Chinese characters of first-line indent, exact 27 pt line spacing when shown in the template.
+- First-level section headings: bold 仿宋 14 pt, 0.5 line before and after, when shown in the confirmed pattern.
+- Use three blank template spacer paragraphs before the department/date/`签发` closing only when that is the supplied pattern. Do not add blank paragraphs to force pagination.
+- Explicitly set `孤行控制`、`与下段同页`、`段中不分页`、`段前分页` to off for every editable paragraph when the user requires that normal-writing rule.
+
+## QA checklist
+
+- Compare attendee and recipient order with the source; do not reorder or normalize spacing.
+- Check title, agenda, section labels, dates, names, figures, and closing fields.
+- Render every page and inspect for clipping, overlap, missing footer/page numbers, broken indentation, and accidental blank pages.

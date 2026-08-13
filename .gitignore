@@ -1,0 +1,12 @@
+# Never publish internal meeting records or user-provided source documents.
+assets/
+examples/
+outputs/
+work/
+*.docx
+*.docm
+*.m4a
+*.mp3
+*.wav
+*.pdf
+.DS_Store

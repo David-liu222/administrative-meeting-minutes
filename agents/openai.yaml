@@ -1,0 +1,4 @@
+interface:
+  display_name: "行政会议纪要"
+  short_description: "依据确认模板和用户修订终稿起草复核中文行政会议纪要"
+  default_prompt: "Use $administrative-meeting-minutes to draft or revise a formal Chinese administrative meeting-minutes DOCX from my notes, recording, template, screenshots, or reviewed Word document."
