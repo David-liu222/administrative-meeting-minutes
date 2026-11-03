@@ -18,7 +18,7 @@ Use the latest Word template explicitly provided by the user as the visual autho
 ## Metadata and numbering
 
 - Follow the supplied template's metadata order. Do not add a host, serial-number, or other metadata field unless the user explicitly requests it.
-- Preserve attendee order, internal name spacing, and recipient order exactly as supplied. Never sort people by title, department, seniority, or assumed reporting order.
+- Use the latest user-confirmed screenshot or list for attendee and recipient order. Read a screenshot from left to right within each row, then continue to the next row; preserve internal name spacing. Reorder by verified grade only when the user explicitly requests that for the current meeting; never infer an order from titles, departments, seniority, or assumed reporting lines. Follow the current confirmed row layout in `references/format-rules.md`.
 - For a reception review that uses the confirmed pattern, format the agenda as `会议议题：  一、……`, followed by `二、……` and `三、……` on separate aligned lines. Use Chinese `一、` through `五、` for first-level sections and Arabic `1.`、`2.` … for ordinary items beneath a section.
 - Keep each issue next to its unnumbered `解决办法：` paragraph.
 
